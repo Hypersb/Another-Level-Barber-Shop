@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-barber-black text-white font-body antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-barber-gold hover:bg-barber-darkgold text-barber-black font-semibold py-3 px-8 rounded-lg transition-all duration-300 shadow-gold hover:shadow-gold-lg transform hover:scale-105;
+  }
+  
+  .btn-secondary {
+    @apply bg-transparent border-2 border-barber-gold text-barber-gold hover:bg-barber-gold hover:text-barber-black font-semibold py-3 px-8 rounded-lg transition-all duration-300;
+  }
+  
+  .card {
+    @apply bg-gradient-to-br from-gray-900/80 to-gray-800/80 backdrop-blur-sm border border-gray-700/50 rounded-xl p-6 shadow-glass;
+  }
+  
+  .glass-card {
+    @apply bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl shadow-glass;
+  }
+  
+  .gold-accent {
+    @apply text-barber-gold;
+  }
+  
+  .section-padding {
+    @apply py-20 px-4 md:px-8 lg:px-16;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-barber-gold via-barber-lightgold to-barber-gold;
+  }
+  
+  .bg-pattern {
+    background-image: 
+      repeating-linear-gradient(45deg, transparent, transparent 10px, rgba(212, 175, 55, 0.03) 10px, rgba(212, 175, 55, 0.03) 20px);
+  }
+}
+
+/* Forest Theme Styles */
+.theme-forest .text-gradient {
+  background: linear-gradient(to right, #6B8E65, #8FBC8F, #B87333);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.theme-forest .bg-pattern {
+  background-image: 
+    repeating-linear-gradient(45deg, transparent, transparent 10px, rgba(75, 124, 59, 0.05) 10px, rgba(75, 124, 59, 0.05) 20px);
+}
+
+.theme-forest .btn-primary {
+  background-color: #4A7C3B;
+  color: white;
+}
+
+.theme-forest .btn-primary:hover {
+  background-color: #2D5016;
+}
+
+.theme-forest .card {
+  background: linear-gradient(to bottom right, rgba(26, 47, 26, 0.9), rgba(45, 80, 22, 0.8));
+  border-color: rgba(74, 124, 59, 0.5);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D4AF37;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B8941E;
+}
+
+/* Loading Animation */
+.loader {
+  border: 4px solid rgba(212, 175, 55, 0.1);
+  border-top: 4px solid #D4AF37;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}

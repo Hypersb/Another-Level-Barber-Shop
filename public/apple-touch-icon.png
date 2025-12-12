@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180">
+  <rect width="180" height="180" fill="#0A0A0A" rx="40"/>
+  <g transform="translate(90, 90)">
+    <!-- Scissors Icon -->
+    <circle cx="-28" cy="-18" r="11" fill="#D4AF37" stroke="#D4AF37" stroke-width="3"/>
+    <circle cx="28" cy="-18" r="11" fill="#D4AF37" stroke="#D4AF37" stroke-width="3"/>
+    <line x1="-28" y1="-18" x2="0" y2="28" stroke="#D4AF37" stroke-width="4" stroke-linecap="round"/>
+    <line x1="28" y1="-18" x2="0" y2="28" stroke="#D4AF37" stroke-width="4" stroke-linecap="round"/>
+    <line x1="-28" y1="-7" x2="-10" y2="14" stroke="#D4AF37" stroke-width="3" stroke-linecap="round"/>
+    <line x1="28" y1="-7" x2="10" y2="14" stroke="#D4AF37" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <!-- Text -->
+  <text x="90" y="135" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#D4AF37" text-anchor="middle">ANOTHER</text>
+  <text x="90" y="158" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#D4AF37" text-anchor="middle">LEVEL</text>
+</svg>
